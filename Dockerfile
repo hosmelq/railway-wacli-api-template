@@ -1,4 +1,4 @@
-ARG WACLI_IMAGE=ghcr.io/hosmelq/railway-wacli-template:latest@sha256:158e625e9b587ed9fc8f22d3bbdfaf18cd38fa7c4527a1f8b0bba6c24ad558b3
+ARG WACLI_IMAGE=ghcr.io/hosmelq/railway-wacli-template:latest@sha256:e4b5c8d7d158aa010f13d85688f4c551d6b0258963104e0de48cc6b4df40fecc
 FROM ${WACLI_IMAGE}
 
 LABEL org.opencontainers.image.description="wacli with a FastAPI HTTP API and persistent WhatsApp sessions for Railway" \
